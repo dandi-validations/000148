@@ -1,0 +1,78 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:19:38,366 [    INFO] Validating 46 files
+2026-12-15 02:19:54,545 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:54,596 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:56,623 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:57,251 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:57,257 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:57,294 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:57,358 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:58,450 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:59,381 [    INFO] [1/46] sub-20210728001/sub-20210728001_icephys.nwb: 2 issues
+2026-12-15 02:19:59,459 [    INFO] [2/46] sub-20210805001/sub-20210805001_icephys.nwb: 2 issues
+2026-12-15 02:20:01,907 [    INFO] [3/46] sub-20210721005/sub-20210721005_icephys.nwb: 2 issues
+2026-12-15 02:20:02,489 [    INFO] [4/46] sub-20210728004/sub-20210728004_icephys.nwb: 2 issues
+2026-12-15 02:20:02,636 [    INFO] [5/46] sub-20210805004/sub-20210805004_icephys.nwb: 2 issues
+2026-12-15 02:20:03,224 [    INFO] [6/46] sub-20210715001/sub-20210715001_icephys.nwb: 2 issues
+2026-12-15 02:20:03,432 [    INFO] [7/46] sub-20210826001/sub-20210826001_icephys.nwb: 2 issues
+2026-12-15 02:20:08,147 [    INFO] [8/46] sub-20210721002/sub-20210721002_icephys.nwb: 1 issue
+2026-12-15 02:20:11,240 [    INFO] [9/46] sub-20210728002/sub-20210728002_icephys.nwb: 2 issues
+2026-12-15 02:20:14,491 [    INFO] [10/46] sub-20210826003/sub-20210826003_icephys.nwb: 2 issues
+2026-12-15 02:20:15,873 [    INFO] [11/46] sub-20210708005/sub-20210708005_icephys.nwb: 2 issues
+2026-12-15 02:20:27,691 [    INFO] [12/46] sub-20210908005/sub-20210908005_icephys.nwb: 2 issues
+2026-12-15 02:20:31,493 [    INFO] [13/46] sub-20210825001/sub-20210825001_icephys.nwb: 2 issues
+2026-12-15 02:20:41,080 [    INFO] [14/46] sub-20210708003/sub-20210708003_icephys.nwb: 2 issues
+2026-12-15 02:20:41,251 [    INFO] [15/46] sub-20210728003/sub-20210728003_icephys.nwb: 2 issues
+2026-12-15 02:20:43,688 [    INFO] [16/46] sub-20210826002/sub-20210826002_icephys.nwb: 2 issues
+2026-12-15 02:20:44,082 [    INFO] [17/46] sub-20210930005/sub-20210930005_icephys.nwb: 2 issues
+2026-12-15 02:20:44,406 [    INFO] [18/46] sub-20210930001/sub-20210930001_icephys.nwb: 2 issues
+2026-12-15 02:20:44,915 [    INFO] [19/46] sub-20210930003/sub-20210930003_icephys.nwb: 2 issues
+2026-12-15 02:20:45,327 [    INFO] [20/46] sub-20210708001/sub-20210708001_icephys.nwb: 2 issues
+2026-12-15 02:20:45,808 [    INFO] [21/46] sub-20210805002/sub-20210805002_icephys.nwb: 2 issues
+2026-12-15 02:20:55,245 [    INFO] [22/46] sub-20210804002/sub-20210804002_icephys.nwb: 2 issues
+2026-12-15 02:20:55,778 [    INFO] [23/46] sub-20210825002/sub-20210825002_icephys.nwb: 2 issues
+2026-12-15 02:20:56,483 [    INFO] [24/46] sub-20210715002/sub-20210715002_icephys.nwb: 2 issues
+2026-12-15 02:20:58,086 [    INFO] [25/46] sub-20210930002/sub-20210930002_icephys.nwb: 2 issues
+2026-12-15 02:20:58,190 [    INFO] [26/46] sub-20210708002/sub-20210708002_icephys.nwb: 2 issues
+2026-12-15 02:20:59,206 [    INFO] [27/46] sub-20210908001/sub-20210908001_icephys.nwb: 2 issues
+2026-12-15 02:20:59,996 [    INFO] [28/46] sub-20210709001/sub-20210709001_icephys.nwb: 2 issues
+2026-12-15 02:21:08,060 [    INFO] [29/46] sub-20210908004/sub-20210908004_icephys.nwb: 2 issues
+2026-12-15 02:21:10,441 [    INFO] [30/46] sub-20210715004/sub-20210715004_icephys.nwb: 2 issues
+2026-12-15 02:21:10,651 [    INFO] [31/46] sub-20210715003/sub-20210715003_icephys.nwb: 2 issues
+2026-12-15 02:21:11,382 [    INFO] [32/46] sub-20210930006/sub-20210930006_icephys.nwb: 2 issues
+2026-12-15 02:21:11,988 [    INFO] [33/46] sub-20210709004/sub-20210709004_icephys.nwb: 2 issues
+2026-12-15 02:21:16,073 [    INFO] [34/46] sub-20210721004/sub-20210721004_icephys.nwb: 2 issues
+2026-12-15 02:21:16,360 [    INFO] [35/46] sub-20210709002/sub-20210709002_icephys.nwb: 2 issues
+2026-12-15 02:21:22,318 [    INFO] [36/46] sub-20210708004/sub-20210708004_icephys.nwb: 2 issues
+2026-12-15 02:21:22,610 [    INFO] [37/46] sub-20210930004/sub-20210930004_icephys.nwb: 2 issues
+2026-12-15 02:21:24,141 [    INFO] [38/46] sub-20210709003/sub-20210709003_icephys.nwb: 2 issues
+2026-12-15 02:21:32,770 [    INFO] [39/46] sub-20210721003/sub-20210721003_icephys.nwb: 2 issues
+2026-12-15 02:21:34,871 [    INFO] [40/46] sub-20210721001/sub-20210721001_icephys.nwb: 2 issues
+2026-12-15 02:21:35,687 [    INFO] [41/46] sub-20210908003/sub-20210908003_icephys.nwb: 2 issues
+2026-12-15 02:21:36,822 [    INFO] [42/46] sub-20210715005/sub-20210715005_icephys.nwb: 2 issues
+2026-12-15 02:21:36,994 [    INFO] [43/46] sub-20210804001/sub-20210804001_icephys.nwb: 2 issues
+2026-12-15 02:21:37,490 [    INFO] [44/46] sub-20210805003/sub-20210805003_icephys.nwb: 2 issues
+2026-12-15 02:21:39,207 [    INFO] [45/46] sub-20210908002/sub-20210908002_icephys.nwb: 2 issues
+2026-12-15 02:21:51,663 [    INFO] [46/46] sub-20210709005/sub-20210709005_icephys.nwb: 2 issues
+2026-12-15 02:21:53,168 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 137
+By severity:
+  WARNING: 91
+  INFO: 46
+By validator:
+  nwbinspector: 91
+  dandi: 46
+By standard:
+  N/A: 91
+  DANDI-LAYOUT: 46
+2026-12-15 02:21:53,169 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.19.35Z-4168.log
+2026-12-15 02:21:53,957 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.21.53Z-15990.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
